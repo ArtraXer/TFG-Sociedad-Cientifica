@@ -197,4 +197,4 @@ Asegúrate de contar con las siguientes tres terminales abiertas en desarrollo:
 ## 📄 Licencia
 
 Este proyecto está bajo la licencia **MIT**. 
-© 2026 – Sociedad Científica de Desarrollo Informático (SCDI). Todos los derechos reservados.
+© 2026 – Sociedad Científica de Desarrollo Informático (SCDI).
