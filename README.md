@@ -2,6 +2,13 @@
 
 Este repositorio contiene la plataforma oficial de la **Sociedad Científica de Desarrollo Informático (SCDI)**, desarrollada como Trabajo de Fin de Grado (TFG). La aplicación proporciona un ecosistema digital premium para la gestión académica, la publicación de artículos científicos, el control de proyectos de investigación, la organización de comités y la venta/inscripción a eventos científicos integrados con pasarelas de pago y seguridad avanzada.
 
+## Demo y despliegue
+
+| Servicio | URL |
+| :--- | :--- |
+| Frontend (Vercel) | https://scdi.vercel.app |
+| Backend (Railway) | https://tfg-sociedad-cientifica-production.up.railway.app/api-docs |
+
 ---
 
 ## 🛠️ Tecnologías y Requisitos mínimos
